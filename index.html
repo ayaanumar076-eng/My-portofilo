@@ -1,358 +1,399 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ayaan Umar | Creative Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayaan Umar | Creative Portfolio</title>
 
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
 
-body {
-  background: #080d1b;
-  color: #fff;
-  font-family: Arial, sans-serif;
-  line-height: 1.6;
-}
+    body {
+      background: #080d1b;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
 
-header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  padding: 18px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: rgba(8,13,27,.92);
-  backdrop-filter: blur(15px);
-  border-bottom: 1px solid #1c2944;
-}
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(8, 13, 27, 0.92);
+      backdrop-filter: blur(15px);
+      border-bottom: 1px solid #1c2944;
+    }
 
-.logo {
-  font-size: 25px;
-  font-weight: bold;
-  color: #38bdf8;
-  letter-spacing: 2px;
-}
+    .logo {
+      font-size: 25px;
+      font-weight: bold;
+      color: #38bdf8;
+      letter-spacing: 2px;
+    }
 
-nav a {
-  color: #cbd5e1;
-  text-decoration: none;
-  margin-left: 22px;
-  font-size: 14px;
-}
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
 
-nav a:hover {
-  color: #38bdf8;
-}
+    nav a:hover {
+      color: #38bdf8;
+    }
 
-section {
-  padding: 90px 9%;
-}
+    section {
+      padding: 90px 9%;
+    }
 
-.hero {
-  min-height: 88vh;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 40px;
-  background: radial-gradient(ellipse at 80% 50%, #102c58 0%, #080d1b 60%);
-}
+    .hero {
+      min-height: 88vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      background: radial-gradient(ellipse at 80% 50%, #102c58 0%, #080d1b 60%);
+    }
 
-.hero-content {
-  max-width: 650px;
-  animation: fadeUp 1s ease;
-}
+    .hero-content {
+      max-width: 650px;
+      animation: fadeUp 1s ease;
+    }
 
-.tag {
-  color: #38bdf8;
-  letter-spacing: 3px;
-  font-size: 13px;
-}
+    .tag {
+      color: #38bdf8;
+      letter-spacing: 3px;
+      font-size: 13px;
+    }
 
-.hero h1 {
-  font-size: clamp(38px, 6vw, 65px);
-  line-height: 1.15;
-  margin: 20px 0;
-}
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 65px);
+      line-height: 1.15;
+      margin: 20px 0;
+    }
 
-.hero h1 span {
-  color: #38bdf8;
-}
+    .hero h1 span {
+      color: #38bdf8;
+    }
 
-.hero h3 {
-  color: #cbd5e1;
-  margin-bottom: 15px;
-}
+    .hero h3 {
+      color: #cbd5e1;
+      margin-bottom: 15px;
+    }
 
-.hero p {
-  color: #94a3b8;
-}
+    .hero p {
+      color: #94a3b8;
+    }
 
-.btn {
-  display: inline-block;
-  padding: 13px 25px;
-  margin-top: 25px;
-  background: #0284c7;
-  color: white;
-  text-decoration: none;
-  border-radius: 8px;
-  transition: .3s;
-}
+    .btn {
+      display: inline-block;
+      padding: 13px 25px;
+      margin-top: 25px;
+      background: #0284c7;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
 
-.btn:hover {
-  background: #38bdf8;
-  color: #080d1b;
-  transform: translateY(-4px);
-}
+    .btn:hover {
+      background: #38bdf8;
+      color: #080d1b;
+      transform: translateY(-4px);
+    }
 
-.avatar {
-  width: 240px;
-  height: 240px;
-  min-width: 240px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  font-size: 85px;
-  font-weight: bold;
-  color: #38bdf8;
-  background: linear-gradient(135deg,#172c54,#101a32);
-  border: 3px solid #38bdf8;
-  box-shadow: 0 0 55px #0284c755;
-}
+    .btn-whatsapp {
+      background: #16a34a;
+    }
 
-.section-title {
-  text-align: center;
-  font-size: 34px;
-  margin-bottom: 38px;
-}
+    .btn-whatsapp:hover {
+      background: #22c55e;
+      color: #080d1b;
+    }
 
-.section-title span {
-  color: #38bdf8;
-}
+    .btn-call {
+      background: #1e293b;
+      border: 1px solid #38bdf8;
+    }
 
-.about-text {
-  max-width: 750px;
-  margin: auto;
-  text-align: center;
-  color: #aebbd0;
-}
+    .btn-call:hover {
+      background: #38bdf8;
+      color: #080d1b;
+    }
 
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 22px;
-}
+    .avatar {
+      width: 240px;
+      height: 240px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      font-size: 85px;
+      font-weight: bold;
+      color: #38bdf8;
+      background: linear-gradient(135deg, #172c54, #101a32);
+      border: 3px solid #38bdf8;
+      box-shadow: 0 0 55px #0284c755;
+    }
 
-.card {
-  padding: 28px;
-  border-radius: 15px;
-  background: linear-gradient(145deg,#14213b,#0d1629);
-  border: 1px solid #263b5c;
-  transition: .3s;
-}
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
 
-.card:hover {
-  transform: translateY(-8px);
-  border-color: #38bdf8;
-  box-shadow: 0 10px 35px #0284c722;
-}
+    .section-title {
+      text-align: center;
+      font-size: 34px;
+      margin-bottom: 38px;
+    }
 
-.card h3 {
-  color: #38bdf8;
-  margin-bottom: 12px;
-}
+    .section-title span {
+      color: #38bdf8;
+    }
 
-.card p {
-  color: #aebbd0;
-  font-size: 14px;
-}
+    .about-text {
+      max-width: 750px;
+      margin: auto;
+      text-align: center;
+      color: #aebbd0;
+    }
 
-.skill {
-  text-align: center;
-  font-weight: bold;
-}
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
 
-.contact {
-  text-align: center;
-}
+    .card {
+      padding: 28px;
+      border-radius: 15px;
+      background: linear-gradient(145deg, #14213b, #0d1629);
+      border: 1px solid #263b5c;
+      transition: 0.3s;
+    }
 
-.contact p {
-  color: #aebbd0;
-}
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: #38bdf8;
+      box-shadow: 0 10px 35px #0284c722;
+    }
 
-footer {
-  padding: 25px;
-  text-align: center;
-  background: #0d1629;
-  color: #94a3b8;
-  border-top: 1px solid #263b5c;
-}
+    .card h3 {
+      color: #38bdf8;
+      margin-bottom: 12px;
+    }
 
-@keyframes fadeUp {
-  from { opacity: 0; transform: translateY(30px); }
-  to { opacity: 1; transform: translateY(0); }
-}
+    .card p {
+      color: #aebbd0;
+      font-size: 14px;
+    }
 
-@media(max-width:700px) {
-  header {
-    flex-direction: column;
-    gap: 12px;
-  }
-  nav {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px;
-  }
-  nav a {
-    margin: 0;
-    font-size: 12px;
-  }
-  .hero {
-    flex-direction: column-reverse;
-    text-align: center;
-    justify-content: center;
-  }
- .avatar {
- width: 150px;
-  height: 150px;
-  min-width: 150px;
-   border-radius: 50%;
-overflow: hidden;
-flex-shrink: 0;
-  font-size: 0;
-}
+    .skill {
+      text-align: center;
+      font-weight: bold;
+    }
 
-.avatar img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: 50%;
-  display: block;
-}
-  }
-  section {
-    padding: 65px 7%;
-  }
-#about img {
-    display: none;
-}
-  .hero .avatar {
-    width: 150px !important;
-    height: 150px !important;
-    min-width: 150px !important;
-    max-width: 150px !important;
-    aspect-ratio: 1 / 1;
-    border-radius: 50%;
-    overflow: hidden;
-    flex: 0 0 150px;
-}
+    .contact {
+      text-align: center;
+      padding-bottom: 50px;
+    }
 
-.hero .avatar img {
-    width: 100% !important;
-    height: 100% !important;
-    object-fit: cover;
-    border-radius: 50%;
-    display: block;
-}
-</style>
-  
+    .contact p {
+      color: #aebbd0;
+    }
 
+    .contact-links {
+      margin-top: 25px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .contact-links .btn {
+      margin-top: 0;
+    }
+
+    footer {
+      padding: 25px 8%;
+      text-align: center;
+      background: #0d1629;
+      color: #94a3b8;
+      border-top: 1px solid #263b5c;
+      font-size: 14px;
+    }
+
+    .footer-contact {
+      margin-bottom: 10px;
+      color: #cbd5e1;
+    }
+
+    .footer-contact a {
+      color: #38bdf8;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+
+    .footer-contact a:hover {
+      text-decoration: underline;
+    }
+
+    .back-top {
+      display: inline-block;
+      margin-top: 10px;
+      color: #94a3b8;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    .back-top:hover {
+      color: #38bdf8;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 700px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+      }
+
+      nav a {
+        margin: 0;
+        font-size: 12px;
+      }
+
+      section {
+        padding: 65px 7%;
+      }
+
+      .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        justify-content: center;
+      }
+
+      .avatar {
+        width: 150px;
+        height: 150px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
-  <div class="logo">AYAAN.</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+  <header>
+    <div class="logo">AYAAN.</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-<section class="hero" id="home">
-  <div class="hero-content">
-    <div class="tag">WELCOME TO MY DIGITAL WORLD</div>
-    <h1>I'm <span>Ayaan Umar</span></h1>
-    <h3>Web Development Learner & Digital Creator</h3>
-    <p>
-      Exploring technology, building creative websites
-      and turning ideas into digital experiences.
-    </p>
-    <a href="#projects" class="btn">Explore My Projects ↗</a>
-  </div>
-
-  <div class="avatar">
-  <img src="Formal Banquet Portrait in Warm Lighting.png" alt="Ayaan Umar">
-</div>
-</section>
-
-<section id="about">
-  <h2 class="section-title">About <span>Me</span></h2>
-  <p class="about-text">
-    I'm Ayaan Umar, a passionate web development learner and digital creator. I enjoy building modern websites, exploring new technologies, and turning creative ideas into practical digital experiences. I'm passionate about technology,
-    web development and digital creativity.
-    Currently learning new skills and building practical
-    projects to grow as a developer.
-  </p>
-</section>
-
-<section id="skills"> 
-    <h2 class="section-title">My <span>Skills</span></h2>
-    <div class="grid">
-        <div class="card skill">HTML</div>
-        <div class="card skill">CSS</div>
-        <div class="card skill">Microsoft Excel</div>
-        <div class="card skill">Canva Design</div>
-        <div class="card skill">Digital Content Creation</div>
-        <div class="card skill">JavaScript (Learning)</div>
-        <div class="card skill">GitHub & GitHub Pages</div>
-        <div class="card skill">Responsive Web Design</div>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="tag">MERI DIGITAL DUNIYA MEIN SWAGAT HAI</div>
+      <h1>Main hoon <span>Ayaan Umar</span></h1>
+      <h3>Web Development Learner & Digital Creator</h3>
+      <p>
+        Technology ko explore karna, creative websites banana
+        aur naye ideas ko digital reality mein badalna mera passion hai.
+      </p>
+      <a href="#projects" class="btn">Mere Projects Dekhein ↗</a>
     </div>
-</section>
-  </div>
-</section>
 
-<section id="projects">
-  <h2 class="section-title">My <span>Projects</span></h2>
-  <div class="grid">
-   
-<div class="card">
-    <h3>Personal Portfolio Website</h3>
-    <p>A responsive personal portfolio website created using HTML and CSS to showcase my skills and work.</p>
-</div>
+    <div class="avatar">
+      <img src="Formal Banquet Portrait in Warm Lighting.png" alt="Ayaan Umar">
+    </div>
+  </section>
 
-<div class="card">
-    <h3>Billing & Inventory App Concept</h3>
-    <p>A practice concept focused on billing, product entries and basic inventory management.</p>
-</div>
+  <section id="about">
+    <h2 class="section-title">Mere <span>Baare Mein</span></h2>
+    <p class="about-text">
+      Main Ayaan Umar hoon — ek passionate web development learner aur digital creator. Mujhe modern websites banana, nayi technologies explore karna aur creative ideas ko practical digital projects mein badalna pasand hai. Ek developer ke roop mein grow karne ke liye main roz kuch naya seekh raha hoon aur real-world projects par kaam kar raha hoon.
+    </p>
+  </section>
 
-<div class="card">
-    <h3>Creative Design Projects</h3>
-    <p>Exploring graphic design, Canva creations and digital content through creative practice.</p>
-</div>
+  <section id="skills">
+    <h2 class="section-title">Meri <span>Skills</span></h2>
+    <div class="grid">
+      <div class="card skill">HTML</div>
+      <div class="card skill">CSS</div>
+      <div class="card skill">Microsoft Excel</div>
+      <div class="card skill">Canva Design</div>
+      <div class="card skill">Digital Content Creation</div>
+      <div class="card skill">JavaScript (Seekh raha hoon)</div>
+      <div class="card skill">GitHub & GitHub Pages</div>
+      <div class="card skill">Responsive Web Design</div>
+    </div>
+  </section>
 
-  </div>
-</section>
+  <section id="projects">
+    <h2 class="section-title">Mere <span>Projects</span></h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Personal Portfolio Website</h3>
+        <p>HTML aur CSS ka use karke banayi gayi ek responsive personal portfolio website, jo meri skills aur kaam ko showcase karti hai.</p>
+      </div>
 
-<section id="contact" class="contact">
-  <h2 class="section-title">Let's <span>Connect</span></h2>
-  <p>Have an idea or project? Let's create something amazing.</p>
-  <a href="#home" class="btn">Back to Top ↑</a>
-</section>
+      <div class="card">
+        <h3>Billing & Inventory App Concept</h3>
+        <p>Billing, product entries aur basic inventory management ko aasaan banane ke liye taiyaar kiya gaya ek practice concept.</p>
+      </div>
 
-<footer>
-  © 2026 Ayaan Umar | Personal Portfolio
-</footer>
+      <div class="card">
+        <h3>Creative Design Projects</h3>
+        <p>Creative practice ke zariye graphic design, Canva creations aur digital content ko explore karne wale projects.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="section-title">Aaiye <span>Connect Karein</span></h2>
+    <p>Koi idea ya project hai dimaag mein? Chaliye milkar kuch kamaal ka banate hain.</p>
+    
+    <div class="contact-links">
+      <a href="mailto:khanayan97326@gmail.com" class="btn">✉️ Email Karein</a>
+      <a href="https://wa.me/916397339456" target="_blank" class="btn btn-whatsapp">💬 WhatsApp Karein</a>
+      <a href="tel:+916397339456" class="btn btn-call">📞 Call Karein</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-contact">
+      📧 <a href="mailto:khanayan97326@gmail.com">khanayan97326@gmail.com</a> | 
+      📱 <a href="tel:+916397339456">+91 63973 39456</a>
+    </div>
+    <div>© 2026 Ayaan Umar | Personal Portfolio</div>
+    <a href="#home" class="back-top">Wapas Upar Jaayein ↑</a>
+  </footer>
 
 </body>
 </html>
